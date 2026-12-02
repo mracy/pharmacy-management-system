@@ -1,0 +1,17 @@
+.env
+/CHANGELOG.md
+/DECISIONS.md
+/ERROR_LOG.md
+/PROJECT_KNOWLEDGE.md
+/TASK_LOG.md
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+staticfiles/
+media/
